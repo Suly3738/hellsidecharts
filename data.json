@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T18:47:51.181Z",
-  "chartDate": "2026-11-28",
-  "prevDate": "2026-11-21",
+  "generatedAt": "2026-11-29T00:25:17.520Z",
+  "chartDate": "2026-11-29",
+  "prevDate": "2026-11-22",
   "channel": {
     "title": "HELLSIDE RECORDS",
     "url": "https://www.youtube.com/@HELLSIDERECORDS"
@@ -67,7 +67,7 @@
     "subscribers": 13,
     "channelViews": 2422,
     "channelCreatedAt": "2026-09-13T12:42:24.227131Z",
-    "viewsDelta": 20,
+    "viewsDelta": 12,
     "firstRelease": "13 wrz 2026",
     "snapshots": 64,
     "firstSnapshot": "2026-09-19"
@@ -88,8 +88,8 @@
       "move": 0,
       "peak": 1,
       "weeks": 10,
-      "viewsDelta": 10,
-      "daysAtTop": 49,
+      "viewsDelta": 5,
+      "daysAtTop": 50,
       "tier": 2
     },
     {
@@ -126,7 +126,7 @@
       "move": 0,
       "peak": 1,
       "weeks": 11,
-      "viewsDelta": 5,
+      "viewsDelta": 2,
       "daysAtTop": 3,
       "tier": 1
     },
@@ -321,12 +321,6 @@
       "total": 1011,
       "top": "e2dKOOVYiaE",
       "topViews": 367
-    },
-    {
-      "date": "2026-09-29",
-      "total": 1047,
-      "top": "e2dKOOVYiaE",
-      "topViews": 375
     },
     {
       "date": "2026-09-30",
@@ -687,6 +681,12 @@
       "total": 2423,
       "top": "fpTg6Q4nbIs",
       "topViews": 663
+    },
+    {
+      "date": "2026-11-29",
+      "total": 2423,
+      "top": "fpTg6Q4nbIs",
+      "topViews": 663
     }
   ],
   "tracks": {
@@ -737,7 +737,7 @@
       "move": 0,
       "peak": 1,
       "weeks": 10,
-      "viewsDelta": 10
+      "viewsDelta": 5
     },
     {
       "pos": 2,
@@ -771,7 +771,7 @@
       "move": 0,
       "peak": 1,
       "weeks": 11,
-      "viewsDelta": 5
+      "viewsDelta": 2
     },
     {
       "pos": 4,
@@ -816,27 +816,14 @@
       "song": "APF",
       "title": "740FREDO - APF",
       "views": 663,
-      "viewsDelta": 10,
+      "viewsDelta": 5,
       "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
       "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg",
       "publishedText": "20 wrz 2026",
-      "pct": 1.5
+      "pct": 0.8
     },
     {
       "pos": 2,
-      "id": "PqJv58Venx0",
-      "artist": "740FREDO",
-      "song": "WEDNESDAY!",
-      "title": "740FREDO - WEDNESDAY!",
-      "views": 497,
-      "viewsDelta": 5,
-      "url": "https://www.youtube.com/watch?v=PqJv58Venx0",
-      "thumb": "https://i.ytimg.com/vi/PqJv58Venx0/mqdefault.jpg",
-      "publishedText": "13 wrz 2026",
-      "pct": 1
-    },
-    {
-      "pos": 3,
       "id": "mNgVoXvDhHE",
       "artist": "740FREDO",
       "song": "SNOOVERS (DISS SOSA)",
@@ -847,6 +834,19 @@
       "thumb": "https://i.ytimg.com/vi/mNgVoXvDhHE/mqdefault.jpg",
       "publishedText": "10 paź 2026",
       "pct": 0.9
+    },
+    {
+      "pos": 3,
+      "id": "PqJv58Venx0",
+      "artist": "740FREDO",
+      "song": "WEDNESDAY!",
+      "title": "740FREDO - WEDNESDAY!",
+      "views": 497,
+      "viewsDelta": 2,
+      "url": "https://www.youtube.com/watch?v=PqJv58Venx0",
+      "thumb": "https://i.ytimg.com/vi/PqJv58Venx0/mqdefault.jpg",
+      "publishedText": "13 wrz 2026",
+      "pct": 0.4
     },
     {
       "pos": 4,
@@ -869,7 +869,7 @@
       "tracks": 4,
       "views": 1921,
       "share": 79.3,
-      "viewsDelta": 20,
+      "viewsDelta": 12,
       "bestPos": 1,
       "top": {
         "id": "fpTg6Q4nbIs",
@@ -912,15 +912,15 @@
     {
       "id": "fpTg6Q4nbIs",
       "from": "2026-10-11",
-      "to": "2026-11-28",
-      "days": 49,
+      "to": "2026-11-29",
+      "days": 50,
       "artist": "740FREDO",
       "song": "APF",
       "title": "740FREDO - APF",
       "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
       "fromText": "11 paź 2026",
-      "toText": "28 lis 2026"
+      "toText": "29 lis 2026"
     },
     {
       "id": "e2dKOOVYiaE",
@@ -990,7 +990,7 @@
       "publishedAt": "2026-09-20T14:06:35Z",
       "publishedText": "20 wrz 2026",
       "isNew": false,
-      "viewsDelta": 10
+      "viewsDelta": 5
     },
     {
       "id": "e2dKOOVYiaE",
@@ -1018,7 +1018,7 @@
       "publishedAt": "2026-09-13T18:00:06Z",
       "publishedText": "13 wrz 2026",
       "isNew": false,
-      "viewsDelta": 5
+      "viewsDelta": 2
     }
   ]
 }
