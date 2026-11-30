@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T07:53:27.294Z",
+  "generatedAt": "2026-11-30T21:11:08.715Z",
   "chartDate": "2026-11-30",
   "prevDate": "2026-11-23",
   "channel": {
@@ -61,13 +61,13 @@
     "allTimePoolSize": 5
   },
   "totals": {
-    "labelViews": 2426,
+    "labelViews": 2428,
     "tracks": 5,
     "artists": 2,
     "subscribers": 13,
     "channelViews": 2426,
     "channelCreatedAt": "2026-09-13T12:42:24.227131Z",
-    "viewsDelta": 13,
+    "viewsDelta": 15,
     "firstRelease": "13 wrz 2026",
     "snapshots": 64,
     "firstSnapshot": "2026-09-19"
@@ -137,7 +137,7 @@
       "artist": "740FREDO",
       "song": "SNOOVERS (DISS SOSA)",
       "title": "740FREDO - SNOOVERS (DISS SOSA)",
-      "views": 437,
+      "views": 439,
       "url": "https://www.youtube.com/watch?v=mNgVoXvDhHE",
       "thumb": "https://i.ytimg.com/vi/mNgVoXvDhHE/mqdefault.jpg",
       "publishedText": "10 paź 2026",
@@ -145,7 +145,7 @@
       "move": 0,
       "peak": 4,
       "weeks": 9,
-      "viewsDelta": 5,
+      "viewsDelta": 7,
       "daysAtTop": 0,
       "tier": 1
     },
@@ -214,7 +214,7 @@
       "artist": "740FREDO",
       "song": "SNOOVERS (DISS SOSA)",
       "title": "740FREDO - SNOOVERS (DISS SOSA)",
-      "views": 437,
+      "views": 439,
       "url": "https://www.youtube.com/watch?v=mNgVoXvDhHE",
       "thumb": "https://i.ytimg.com/vi/mNgVoXvDhHE/mqdefault.jpg",
       "tier": 1,
@@ -255,13 +255,13 @@
       "artist": "740FREDO",
       "song": "SNOOVERS (DISS SOSA)",
       "title": "740FREDO - SNOOVERS (DISS SOSA)",
-      "views": 437,
+      "views": 439,
       "url": "https://www.youtube.com/watch?v=mNgVoXvDhHE",
       "thumb": "https://i.ytimg.com/vi/mNgVoXvDhHE/mqdefault.jpg",
       "nextTier": 2,
       "nextName": "Piekło",
-      "missing": 63,
-      "progress": 75
+      "missing": 61,
+      "progress": 76
     },
     {
       "id": "LbltsJKmLdQ",
@@ -684,7 +684,7 @@
     },
     {
       "date": "2026-11-30",
-      "total": 2426,
+      "total": 2428,
       "top": "fpTg6Q4nbIs",
       "topViews": 664
     }
@@ -780,7 +780,7 @@
       "artist": "740FREDO",
       "song": "SNOOVERS (DISS SOSA)",
       "title": "740FREDO - SNOOVERS (DISS SOSA)",
-      "views": 437,
+      "views": 439,
       "url": "https://www.youtube.com/watch?v=mNgVoXvDhHE",
       "thumb": "https://i.ytimg.com/vi/mNgVoXvDhHE/mqdefault.jpg",
       "publishedText": "10 paź 2026",
@@ -788,7 +788,7 @@
       "move": 0,
       "peak": 4,
       "weeks": 9,
-      "viewsDelta": 5
+      "viewsDelta": 7
     },
     {
       "pos": 5,
@@ -811,6 +811,19 @@
   "rising": [
     {
       "pos": 1,
+      "id": "mNgVoXvDhHE",
+      "artist": "740FREDO",
+      "song": "SNOOVERS (DISS SOSA)",
+      "title": "740FREDO - SNOOVERS (DISS SOSA)",
+      "views": 439,
+      "viewsDelta": 7,
+      "url": "https://www.youtube.com/watch?v=mNgVoXvDhHE",
+      "thumb": "https://i.ytimg.com/vi/mNgVoXvDhHE/mqdefault.jpg",
+      "publishedText": "10 paź 2026",
+      "pct": 1.6
+    },
+    {
+      "pos": 2,
       "id": "fpTg6Q4nbIs",
       "artist": "740FREDO",
       "song": "APF",
@@ -821,19 +834,6 @@
       "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg",
       "publishedText": "20 wrz 2026",
       "pct": 0.8
-    },
-    {
-      "pos": 2,
-      "id": "mNgVoXvDhHE",
-      "artist": "740FREDO",
-      "song": "SNOOVERS (DISS SOSA)",
-      "title": "740FREDO - SNOOVERS (DISS SOSA)",
-      "views": 437,
-      "viewsDelta": 5,
-      "url": "https://www.youtube.com/watch?v=mNgVoXvDhHE",
-      "thumb": "https://i.ytimg.com/vi/mNgVoXvDhHE/mqdefault.jpg",
-      "publishedText": "10 paź 2026",
-      "pct": 1.2
     },
     {
       "pos": 3,
@@ -854,9 +854,9 @@
       "pos": 1,
       "name": "740FREDO",
       "tracks": 4,
-      "views": 1924,
+      "views": 1926,
       "share": 79.3,
-      "viewsDelta": 13,
+      "viewsDelta": 15,
       "bestPos": 1,
       "top": {
         "id": "fpTg6Q4nbIs",
@@ -942,14 +942,14 @@
       "artist": "740FREDO",
       "song": "SNOOVERS (DISS SOSA)",
       "title": "740FREDO - SNOOVERS (DISS SOSA)",
-      "views": 437,
+      "views": 439,
       "url": "https://www.youtube.com/watch?v=mNgVoXvDhHE",
       "thumb": "https://i.ytimg.com/vi/mNgVoXvDhHE/mqdefault.jpg",
       "thumbLarge": "https://i.ytimg.com/vi/mNgVoXvDhHE/hqdefault.jpg",
       "publishedAt": "2026-10-10T03:46:14Z",
       "publishedText": "10 paź 2026",
       "isNew": false,
-      "viewsDelta": 5
+      "viewsDelta": 7
     },
     {
       "id": "LbltsJKmLdQ",
