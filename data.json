@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T14:59:46.977Z",
-  "chartDate": "2026-12-07",
-  "prevDate": "2026-11-30",
+  "generatedAt": "2026-12-08T04:12:53.107Z",
+  "chartDate": "2026-12-08",
+  "prevDate": "2026-12-01",
   "channel": {
     "title": "HELLSIDE RECORDS",
     "url": "https://www.youtube.com/@HELLSIDERECORDS"
@@ -67,7 +67,7 @@
     "subscribers": 13,
     "channelViews": 2464,
     "channelCreatedAt": "2026-09-13T12:42:24.227131Z",
-    "viewsDelta": 36,
+    "viewsDelta": 31,
     "firstRelease": "13 wrz 2026",
     "snapshots": 65,
     "firstSnapshot": "2026-09-19"
@@ -88,8 +88,8 @@
       "move": 0,
       "peak": 1,
       "weeks": 12,
-      "viewsDelta": 12,
-      "daysAtTop": 58,
+      "viewsDelta": 11,
+      "daysAtTop": 59,
       "tier": 2
     },
     {
@@ -107,7 +107,7 @@
       "move": 0,
       "peak": 1,
       "weeks": 13,
-      "viewsDelta": 8,
+      "viewsDelta": 7,
       "daysAtTop": 13,
       "tier": 2
     },
@@ -126,7 +126,7 @@
       "move": 0,
       "peak": 1,
       "weeks": 13,
-      "viewsDelta": 5,
+      "viewsDelta": 4,
       "daysAtTop": 3,
       "tier": 2
     },
@@ -145,7 +145,7 @@
       "move": 0,
       "peak": 4,
       "weeks": 10,
-      "viewsDelta": 5,
+      "viewsDelta": 4,
       "daysAtTop": 0,
       "tier": 1
     },
@@ -164,7 +164,7 @@
       "move": 0,
       "peak": 4,
       "weeks": 10,
-      "viewsDelta": 6,
+      "viewsDelta": 5,
       "daysAtTop": 0,
       "tier": 1
     }
@@ -327,12 +327,6 @@
       "total": 1310,
       "top": "e2dKOOVYiaE",
       "topViews": 417
-    },
-    {
-      "date": "2026-10-08",
-      "total": 1413,
-      "top": "e2dKOOVYiaE",
-      "topViews": 435
     },
     {
       "date": "2026-10-09",
@@ -693,6 +687,12 @@
       "total": 2464,
       "top": "fpTg6Q4nbIs",
       "topViews": 676
+    },
+    {
+      "date": "2026-12-08",
+      "total": 2464,
+      "top": "fpTg6Q4nbIs",
+      "topViews": 676
     }
   ],
   "tracks": {
@@ -743,7 +743,7 @@
       "move": 0,
       "peak": 1,
       "weeks": 12,
-      "viewsDelta": 12
+      "viewsDelta": 11
     },
     {
       "pos": 2,
@@ -760,7 +760,7 @@
       "move": 0,
       "peak": 1,
       "weeks": 13,
-      "viewsDelta": 8
+      "viewsDelta": 7
     },
     {
       "pos": 3,
@@ -777,7 +777,7 @@
       "move": 0,
       "peak": 1,
       "weeks": 13,
-      "viewsDelta": 5
+      "viewsDelta": 4
     },
     {
       "pos": 4,
@@ -794,7 +794,7 @@
       "move": 0,
       "peak": 4,
       "weeks": 10,
-      "viewsDelta": 5
+      "viewsDelta": 4
     },
     {
       "pos": 5,
@@ -811,7 +811,7 @@
       "move": 0,
       "peak": 4,
       "weeks": 10,
-      "viewsDelta": 6
+      "viewsDelta": 5
     }
   ],
   "rising": [
@@ -822,11 +822,11 @@
       "song": "APF",
       "title": "740FREDO - APF",
       "views": 676,
-      "viewsDelta": 12,
+      "viewsDelta": 11,
       "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
       "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg",
       "publishedText": "20 wrz 2026",
-      "pct": 1.8
+      "pct": 1.7
     },
     {
       "pos": 2,
@@ -835,11 +835,11 @@
       "song": "MIJAM KONKURENCJE",
       "title": "740VICEJAVIER - MIJAM KONKURENCJE",
       "views": 510,
-      "viewsDelta": 8,
+      "viewsDelta": 7,
       "url": "https://www.youtube.com/watch?v=e2dKOOVYiaE",
       "thumb": "https://i.ytimg.com/vi/e2dKOOVYiaE/mqdefault.jpg",
       "publishedText": "19 wrz 2026",
-      "pct": 1.6
+      "pct": 1.4
     },
     {
       "pos": 3,
@@ -848,11 +848,11 @@
       "song": "BEAST",
       "title": "740FREDO - BEAST",
       "views": 331,
-      "viewsDelta": 6,
+      "viewsDelta": 5,
       "url": "https://www.youtube.com/watch?v=LbltsJKmLdQ",
       "thumb": "https://i.ytimg.com/vi/LbltsJKmLdQ/mqdefault.jpg",
       "publishedText": "4 paź 2026",
-      "pct": 1.8
+      "pct": 1.5
     },
     {
       "pos": 4,
@@ -861,11 +861,11 @@
       "song": "WEDNESDAY!",
       "title": "740FREDO - WEDNESDAY!",
       "views": 503,
-      "viewsDelta": 5,
+      "viewsDelta": 4,
       "url": "https://www.youtube.com/watch?v=PqJv58Venx0",
       "thumb": "https://i.ytimg.com/vi/PqJv58Venx0/mqdefault.jpg",
       "publishedText": "13 wrz 2026",
-      "pct": 1
+      "pct": 0.8
     },
     {
       "pos": 5,
@@ -874,11 +874,11 @@
       "song": "SNOOVERS (DISS SOSA)",
       "title": "740FREDO - SNOOVERS (DISS SOSA)",
       "views": 444,
-      "viewsDelta": 5,
+      "viewsDelta": 4,
       "url": "https://www.youtube.com/watch?v=mNgVoXvDhHE",
       "thumb": "https://i.ytimg.com/vi/mNgVoXvDhHE/mqdefault.jpg",
       "publishedText": "10 paź 2026",
-      "pct": 1.1
+      "pct": 0.9
     }
   ],
   "artists": [
@@ -888,7 +888,7 @@
       "tracks": 4,
       "views": 1954,
       "share": 79.3,
-      "viewsDelta": 28,
+      "viewsDelta": 24,
       "bestPos": 1,
       "top": {
         "id": "fpTg6Q4nbIs",
@@ -910,7 +910,7 @@
       "tracks": 1,
       "views": 510,
       "share": 20.7,
-      "viewsDelta": 8,
+      "viewsDelta": 7,
       "bestPos": 2,
       "top": {
         "id": "e2dKOOVYiaE",
@@ -931,15 +931,15 @@
     {
       "id": "fpTg6Q4nbIs",
       "from": "2026-10-11",
-      "to": "2026-12-07",
-      "days": 58,
+      "to": "2026-12-08",
+      "days": 59,
       "artist": "740FREDO",
       "song": "APF",
       "title": "740FREDO - APF",
       "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
       "fromText": "11 paź 2026",
-      "toText": "7 gru 2026"
+      "toText": "8 gru 2026"
     },
     {
       "id": "e2dKOOVYiaE",
@@ -981,7 +981,7 @@
       "publishedAt": "2026-10-10T03:46:14Z",
       "publishedText": "10 paź 2026",
       "isNew": false,
-      "viewsDelta": 5
+      "viewsDelta": 4
     },
     {
       "id": "LbltsJKmLdQ",
@@ -995,7 +995,7 @@
       "publishedAt": "2026-10-04T15:57:36Z",
       "publishedText": "4 paź 2026",
       "isNew": false,
-      "viewsDelta": 6
+      "viewsDelta": 5
     },
     {
       "id": "fpTg6Q4nbIs",
@@ -1009,7 +1009,7 @@
       "publishedAt": "2026-09-20T14:06:35Z",
       "publishedText": "20 wrz 2026",
       "isNew": false,
-      "viewsDelta": 12
+      "viewsDelta": 11
     },
     {
       "id": "e2dKOOVYiaE",
@@ -1023,7 +1023,7 @@
       "publishedAt": "2026-09-19T00:46:43Z",
       "publishedText": "19 wrz 2026",
       "isNew": false,
-      "viewsDelta": 8
+      "viewsDelta": 7
     },
     {
       "id": "PqJv58Venx0",
@@ -1037,7 +1037,7 @@
       "publishedAt": "2026-09-13T18:00:06Z",
       "publishedText": "13 wrz 2026",
       "isNew": false,
-      "viewsDelta": 5
+      "viewsDelta": 4
     }
   ]
 }
