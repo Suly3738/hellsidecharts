@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T23:56:46.995Z",
+  "generatedAt": "2026-12-11T14:50:52.044Z",
   "chartDate": "2026-12-11",
   "prevDate": "2026-12-04",
   "channel": {
@@ -61,13 +61,13 @@
     "allTimePoolSize": 5
   },
   "totals": {
-    "labelViews": 2474,
+    "labelViews": 2475,
     "tracks": 5,
     "artists": 2,
     "subscribers": 13,
-    "channelViews": 2471,
+    "channelViews": 2474,
     "channelCreatedAt": "2026-09-13T12:42:24.227131Z",
-    "viewsDelta": 24,
+    "viewsDelta": 25,
     "firstRelease": "13 wrz 2026",
     "snapshots": 65,
     "firstSnapshot": "2026-09-19"
@@ -80,7 +80,7 @@
       "artist": "740FREDO",
       "song": "APF",
       "title": "740FREDO - APF",
-      "views": 679,
+      "views": 680,
       "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
       "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg",
       "publishedText": "20 wrz 2026",
@@ -88,7 +88,7 @@
       "move": 0,
       "peak": 1,
       "weeks": 12,
-      "viewsDelta": 8,
+      "viewsDelta": 9,
       "daysAtTop": 61,
       "tier": 2
     },
@@ -175,7 +175,7 @@
       "artist": "740FREDO",
       "song": "APF",
       "title": "740FREDO - APF",
-      "views": 679,
+      "views": 680,
       "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
       "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg",
       "tier": 2,
@@ -268,12 +268,12 @@
       "artist": "740FREDO",
       "song": "APF",
       "title": "740FREDO - APF",
-      "views": 679,
+      "views": 680,
       "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
       "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg",
       "nextTier": 3,
       "nextName": "Inferno",
-      "missing": 321,
+      "missing": 320,
       "progress": 36
     },
     {
@@ -690,9 +690,9 @@
     },
     {
       "date": "2026-12-11",
-      "total": 2474,
+      "total": 2475,
       "top": "fpTg6Q4nbIs",
-      "topViews": 679
+      "topViews": 680
     }
   ],
   "tracks": {
@@ -735,7 +735,7 @@
       "artist": "740FREDO",
       "song": "APF",
       "title": "740FREDO - APF",
-      "views": 679,
+      "views": 680,
       "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
       "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg",
       "publishedText": "20 wrz 2026",
@@ -743,7 +743,7 @@
       "move": 0,
       "peak": 1,
       "weeks": 12,
-      "viewsDelta": 8
+      "viewsDelta": 9
     },
     {
       "pos": 2,
@@ -821,12 +821,12 @@
       "artist": "740FREDO",
       "song": "APF",
       "title": "740FREDO - APF",
-      "views": 679,
-      "viewsDelta": 8,
+      "views": 680,
+      "viewsDelta": 9,
       "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
       "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg",
       "publishedText": "20 wrz 2026",
-      "pct": 1.2
+      "pct": 1.3
     },
     {
       "pos": 2,
@@ -886,15 +886,15 @@
       "pos": 1,
       "name": "740FREDO",
       "tracks": 4,
-      "views": 1963,
-      "share": 79.3,
-      "viewsDelta": 20,
+      "views": 1964,
+      "share": 79.4,
+      "viewsDelta": 21,
       "bestPos": 1,
       "top": {
         "id": "fpTg6Q4nbIs",
         "song": "APF",
         "title": "740FREDO - APF",
-        "views": 679,
+        "views": 680,
         "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
         "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg"
       },
@@ -909,7 +909,7 @@
       "name": "740VICEJAVIER",
       "tracks": 1,
       "views": 511,
-      "share": 20.7,
+      "share": 20.6,
       "viewsDelta": 4,
       "bestPos": 2,
       "top": {
@@ -1002,14 +1002,14 @@
       "artist": "740FREDO",
       "song": "APF",
       "title": "740FREDO - APF",
-      "views": 679,
+      "views": 680,
       "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
       "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg",
       "thumbLarge": "https://i.ytimg.com/vi/fpTg6Q4nbIs/hqdefault.jpg",
       "publishedAt": "2026-09-20T14:06:35Z",
       "publishedText": "20 wrz 2026",
       "isNew": false,
-      "viewsDelta": 8
+      "viewsDelta": 9
     },
     {
       "id": "e2dKOOVYiaE",
