@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T22:43:16.236Z",
-  "chartDate": "2026-12-25",
-  "prevDate": "2026-12-18",
+  "generatedAt": "2026-12-26T02:52:33.561Z",
+  "chartDate": "2026-12-26",
+  "prevDate": "2026-12-19",
   "channel": {
     "title": "HELLSIDE RECORDS",
     "url": "https://www.youtube.com/@HELLSIDERECORDS"
@@ -67,9 +67,9 @@
     "subscribers": 13,
     "channelViews": 2533,
     "channelCreatedAt": "2026-09-13T12:42:24.227131Z",
-    "viewsDelta": 19,
+    "viewsDelta": 14,
     "firstRelease": "13 wrz 2026",
-    "snapshots": 67,
+    "snapshots": 68,
     "firstSnapshot": "2026-09-19"
   },
   "now": [
@@ -88,8 +88,8 @@
       "move": 0,
       "peak": 1,
       "weeks": 14,
-      "viewsDelta": 13,
-      "daysAtTop": 75,
+      "viewsDelta": 8,
+      "daysAtTop": 76,
       "tier": 2
     },
     {
@@ -705,6 +705,12 @@
       "total": 2533,
       "top": "fpTg6Q4nbIs",
       "topViews": 715
+    },
+    {
+      "date": "2026-12-26",
+      "total": 2533,
+      "top": "fpTg6Q4nbIs",
+      "topViews": 715
     }
   ],
   "tracks": {
@@ -755,7 +761,7 @@
       "move": 0,
       "peak": 1,
       "weeks": 14,
-      "viewsDelta": 13
+      "viewsDelta": 8
     },
     {
       "pos": 2,
@@ -834,11 +840,11 @@
       "song": "APF",
       "title": "740FREDO - APF",
       "views": 715,
-      "viewsDelta": 13,
+      "viewsDelta": 8,
       "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
       "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg",
       "publishedText": "20 wrz 2026",
-      "pct": 1.9
+      "pct": 1.1
     },
     {
       "pos": 2,
@@ -900,7 +906,7 @@
       "tracks": 4,
       "views": 2016,
       "share": 79.6,
-      "viewsDelta": 17,
+      "viewsDelta": 12,
       "bestPos": 1,
       "top": {
         "id": "fpTg6Q4nbIs",
@@ -943,15 +949,15 @@
     {
       "id": "fpTg6Q4nbIs",
       "from": "2026-10-12",
-      "to": "2026-12-25",
-      "days": 75,
+      "to": "2026-12-26",
+      "days": 76,
       "artist": "740FREDO",
       "song": "APF",
       "title": "740FREDO - APF",
       "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
       "fromText": "12 paź 2026",
-      "toText": "25 gru 2026"
+      "toText": "26 gru 2026"
     },
     {
       "id": "e2dKOOVYiaE",
@@ -1021,7 +1027,7 @@
       "publishedAt": "2026-09-20T14:06:35Z",
       "publishedText": "20 wrz 2026",
       "isNew": false,
-      "viewsDelta": 13
+      "viewsDelta": 8
     },
     {
       "id": "e2dKOOVYiaE",
