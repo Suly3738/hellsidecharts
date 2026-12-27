@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-27T19:35:30.187Z",
-  "chartDate": "2026-12-27",
-  "prevDate": "2026-12-20",
+  "generatedAt": "2026-12-27T23:40:25.067Z",
+  "chartDate": "2026-12-28",
+  "prevDate": "2026-12-21",
   "channel": {
     "title": "HELLSIDE RECORDS",
     "url": "https://www.youtube.com/@HELLSIDERECORDS"
@@ -67,7 +67,7 @@
     "subscribers": 13,
     "channelViews": 2535,
     "channelCreatedAt": "2026-09-13T12:42:24.227131Z",
-    "viewsDelta": 14,
+    "viewsDelta": 11,
     "firstRelease": "13 wrz 2026",
     "snapshots": 68,
     "firstSnapshot": "2026-09-19"
@@ -87,9 +87,9 @@
       "prevPos": 1,
       "move": 0,
       "peak": 1,
-      "weeks": 14,
-      "viewsDelta": 8,
-      "daysAtTop": 77,
+      "weeks": 15,
+      "viewsDelta": 5,
+      "daysAtTop": 78,
       "tier": 2
     },
     {
@@ -106,7 +106,7 @@
       "prevPos": 2,
       "move": 0,
       "peak": 1,
-      "weeks": 15,
+      "weeks": 16,
       "viewsDelta": 2,
       "daysAtTop": 8,
       "tier": 2
@@ -125,7 +125,7 @@
       "prevPos": 3,
       "move": 0,
       "peak": 1,
-      "weeks": 15,
+      "weeks": 16,
       "viewsDelta": 1,
       "daysAtTop": 3,
       "tier": 2
@@ -144,7 +144,7 @@
       "prevPos": 4,
       "move": 0,
       "peak": 4,
-      "weeks": 11,
+      "weeks": 12,
       "viewsDelta": 2,
       "daysAtTop": 0,
       "tier": 1
@@ -163,7 +163,7 @@
       "prevPos": 5,
       "move": 0,
       "peak": 4,
-      "weeks": 12,
+      "weeks": 13,
       "viewsDelta": 1,
       "daysAtTop": 0,
       "tier": 1
@@ -345,12 +345,6 @@
       "total": 2265,
       "top": "fpTg6Q4nbIs",
       "topViews": 577
-    },
-    {
-      "date": "2026-10-28",
-      "total": 2270,
-      "top": "fpTg6Q4nbIs",
-      "topViews": 579
     },
     {
       "date": "2026-10-29",
@@ -711,6 +705,12 @@
       "total": 2535,
       "top": "fpTg6Q4nbIs",
       "topViews": 717
+    },
+    {
+      "date": "2026-12-28",
+      "total": 2535,
+      "top": "fpTg6Q4nbIs",
+      "topViews": 717
     }
   ],
   "tracks": {
@@ -760,8 +760,8 @@
       "prevPos": 1,
       "move": 0,
       "peak": 1,
-      "weeks": 14,
-      "viewsDelta": 8
+      "weeks": 15,
+      "viewsDelta": 5
     },
     {
       "pos": 2,
@@ -777,7 +777,7 @@
       "prevPos": 2,
       "move": 0,
       "peak": 1,
-      "weeks": 15,
+      "weeks": 16,
       "viewsDelta": 2
     },
     {
@@ -794,7 +794,7 @@
       "prevPos": 3,
       "move": 0,
       "peak": 1,
-      "weeks": 15,
+      "weeks": 16,
       "viewsDelta": 1
     },
     {
@@ -811,7 +811,7 @@
       "prevPos": 4,
       "move": 0,
       "peak": 4,
-      "weeks": 11,
+      "weeks": 12,
       "viewsDelta": 2
     },
     {
@@ -828,7 +828,7 @@
       "prevPos": 5,
       "move": 0,
       "peak": 4,
-      "weeks": 12,
+      "weeks": 13,
       "viewsDelta": 1
     }
   ],
@@ -840,11 +840,11 @@
       "song": "APF",
       "title": "740FREDO - APF",
       "views": 717,
-      "viewsDelta": 8,
+      "viewsDelta": 5,
       "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
       "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg",
       "publishedText": "20 wrz 2026",
-      "pct": 1.1
+      "pct": 0.7
     },
     {
       "pos": 2,
@@ -906,7 +906,7 @@
       "tracks": 4,
       "views": 2018,
       "share": 79.6,
-      "viewsDelta": 12,
+      "viewsDelta": 9,
       "bestPos": 1,
       "top": {
         "id": "fpTg6Q4nbIs",
@@ -949,15 +949,15 @@
     {
       "id": "fpTg6Q4nbIs",
       "from": "2026-10-12",
-      "to": "2026-12-27",
-      "days": 77,
+      "to": "2026-12-28",
+      "days": 78,
       "artist": "740FREDO",
       "song": "APF",
       "title": "740FREDO - APF",
       "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
       "fromText": "12 paź 2026",
-      "toText": "27 gru 2026"
+      "toText": "28 gru 2026"
     },
     {
       "id": "e2dKOOVYiaE",
@@ -1027,7 +1027,7 @@
       "publishedAt": "2026-09-20T14:06:35Z",
       "publishedText": "20 wrz 2026",
       "isNew": false,
-      "viewsDelta": 8
+      "viewsDelta": 5
     },
     {
       "id": "e2dKOOVYiaE",
