@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-26T20:44:49.544Z",
-  "chartDate": "2026-12-26",
-  "prevDate": "2026-12-19",
+  "generatedAt": "2026-12-27T00:32:14.960Z",
+  "chartDate": "2026-12-27",
+  "prevDate": "2026-12-20",
   "channel": {
     "title": "HELLSIDE RECORDS",
     "url": "https://www.youtube.com/@HELLSIDERECORDS"
@@ -61,13 +61,13 @@
     "allTimePoolSize": 5
   },
   "totals": {
-    "labelViews": 2533,
+    "labelViews": 2534,
     "tracks": 5,
     "artists": 2,
     "subscribers": 13,
     "channelViews": 2533,
     "channelCreatedAt": "2026-09-13T12:42:24.227131Z",
-    "viewsDelta": 14,
+    "viewsDelta": 13,
     "firstRelease": "13 wrz 2026",
     "snapshots": 68,
     "firstSnapshot": "2026-09-19"
@@ -80,7 +80,7 @@
       "artist": "740FREDO",
       "song": "APF",
       "title": "740FREDO - APF",
-      "views": 715,
+      "views": 716,
       "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
       "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg",
       "publishedText": "20 wrz 2026",
@@ -88,8 +88,8 @@
       "move": 0,
       "peak": 1,
       "weeks": 14,
-      "viewsDelta": 8,
-      "daysAtTop": 76,
+      "viewsDelta": 7,
+      "daysAtTop": 77,
       "tier": 2
     },
     {
@@ -175,7 +175,7 @@
       "artist": "740FREDO",
       "song": "APF",
       "title": "740FREDO - APF",
-      "views": 715,
+      "views": 716,
       "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
       "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg",
       "tier": 2,
@@ -268,12 +268,12 @@
       "artist": "740FREDO",
       "song": "APF",
       "title": "740FREDO - APF",
-      "views": 715,
+      "views": 716,
       "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
       "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg",
       "nextTier": 3,
       "nextName": "Inferno",
-      "missing": 285,
+      "missing": 284,
       "progress": 43
     },
     {
@@ -345,12 +345,6 @@
       "total": 2265,
       "top": "fpTg6Q4nbIs",
       "topViews": 577
-    },
-    {
-      "date": "2026-10-27",
-      "total": 2268,
-      "top": "fpTg6Q4nbIs",
-      "topViews": 578
     },
     {
       "date": "2026-10-28",
@@ -711,6 +705,12 @@
       "total": 2533,
       "top": "fpTg6Q4nbIs",
       "topViews": 715
+    },
+    {
+      "date": "2026-12-27",
+      "total": 2534,
+      "top": "fpTg6Q4nbIs",
+      "topViews": 716
     }
   ],
   "tracks": {
@@ -753,7 +753,7 @@
       "artist": "740FREDO",
       "song": "APF",
       "title": "740FREDO - APF",
-      "views": 715,
+      "views": 716,
       "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
       "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg",
       "publishedText": "20 wrz 2026",
@@ -761,7 +761,7 @@
       "move": 0,
       "peak": 1,
       "weeks": 14,
-      "viewsDelta": 8
+      "viewsDelta": 7
     },
     {
       "pos": 2,
@@ -839,12 +839,12 @@
       "artist": "740FREDO",
       "song": "APF",
       "title": "740FREDO - APF",
-      "views": 715,
-      "viewsDelta": 8,
+      "views": 716,
+      "viewsDelta": 7,
       "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
       "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg",
       "publishedText": "20 wrz 2026",
-      "pct": 1.1
+      "pct": 1
     },
     {
       "pos": 2,
@@ -904,15 +904,15 @@
       "pos": 1,
       "name": "740FREDO",
       "tracks": 4,
-      "views": 2016,
+      "views": 2017,
       "share": 79.6,
-      "viewsDelta": 12,
+      "viewsDelta": 11,
       "bestPos": 1,
       "top": {
         "id": "fpTg6Q4nbIs",
         "song": "APF",
         "title": "740FREDO - APF",
-        "views": 715,
+        "views": 716,
         "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
         "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg"
       },
@@ -949,15 +949,15 @@
     {
       "id": "fpTg6Q4nbIs",
       "from": "2026-10-12",
-      "to": "2026-12-26",
-      "days": 76,
+      "to": "2026-12-27",
+      "days": 77,
       "artist": "740FREDO",
       "song": "APF",
       "title": "740FREDO - APF",
       "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
       "fromText": "12 paź 2026",
-      "toText": "26 gru 2026"
+      "toText": "27 gru 2026"
     },
     {
       "id": "e2dKOOVYiaE",
@@ -1020,14 +1020,14 @@
       "artist": "740FREDO",
       "song": "APF",
       "title": "740FREDO - APF",
-      "views": 715,
+      "views": 716,
       "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
       "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg",
       "thumbLarge": "https://i.ytimg.com/vi/fpTg6Q4nbIs/hqdefault.jpg",
       "publishedAt": "2026-09-20T14:06:35Z",
       "publishedText": "20 wrz 2026",
       "isNew": false,
-      "viewsDelta": 8
+      "viewsDelta": 7
     },
     {
       "id": "e2dKOOVYiaE",
