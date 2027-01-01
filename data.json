@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T22:35:40.080Z",
-  "chartDate": "2026-12-31",
-  "prevDate": "2026-12-24",
+  "generatedAt": "2027-01-01T03:42:08.195Z",
+  "chartDate": "2027-01-01",
+  "prevDate": "2026-12-25",
   "channel": {
     "title": "HELLSIDE RECORDS",
     "url": "https://www.youtube.com/@HELLSIDERECORDS"
@@ -61,13 +61,13 @@
     "allTimePoolSize": 5
   },
   "totals": {
-    "labelViews": 2556,
+    "labelViews": 2558,
     "tracks": 5,
     "artists": 2,
     "subscribers": 13,
     "channelViews": 2547,
     "channelCreatedAt": "2026-09-13T12:42:24.227131Z",
-    "viewsDelta": 24,
+    "viewsDelta": 25,
     "firstRelease": "13 wrz 2026",
     "snapshots": 68,
     "firstSnapshot": "2026-09-19"
@@ -80,7 +80,7 @@
       "artist": "740FREDO",
       "song": "APF",
       "title": "740FREDO - APF",
-      "views": 722,
+      "views": 723,
       "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
       "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg",
       "publishedText": "20 wrz 2026",
@@ -89,7 +89,7 @@
       "peak": 1,
       "weeks": 15,
       "viewsDelta": 8,
-      "daysAtTop": 81,
+      "daysAtTop": 82,
       "tier": 2
     },
     {
@@ -99,7 +99,7 @@
       "artist": "740VICEJAVIER",
       "song": "MIJAM KONKURENCJE",
       "title": "740VICEJAVIER - MIJAM KONKURENCJE",
-      "views": 519,
+      "views": 520,
       "url": "https://www.youtube.com/watch?v=e2dKOOVYiaE",
       "thumb": "https://i.ytimg.com/vi/e2dKOOVYiaE/mqdefault.jpg",
       "publishedText": "19 wrz 2026",
@@ -107,7 +107,7 @@
       "move": 0,
       "peak": 1,
       "weeks": 16,
-      "viewsDelta": 2,
+      "viewsDelta": 3,
       "daysAtTop": 8,
       "tier": 2
     },
@@ -175,7 +175,7 @@
       "artist": "740FREDO",
       "song": "APF",
       "title": "740FREDO - APF",
-      "views": 722,
+      "views": 723,
       "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
       "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg",
       "tier": 2,
@@ -188,7 +188,7 @@
       "artist": "740VICEJAVIER",
       "song": "MIJAM KONKURENCJE",
       "title": "740VICEJAVIER - MIJAM KONKURENCJE",
-      "views": 519,
+      "views": 520,
       "url": "https://www.youtube.com/watch?v=e2dKOOVYiaE",
       "thumb": "https://i.ytimg.com/vi/e2dKOOVYiaE/mqdefault.jpg",
       "tier": 2,
@@ -268,25 +268,25 @@
       "artist": "740FREDO",
       "song": "APF",
       "title": "740FREDO - APF",
-      "views": 722,
+      "views": 723,
       "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
       "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg",
       "nextTier": 3,
       "nextName": "Inferno",
-      "missing": 278,
-      "progress": 44
+      "missing": 277,
+      "progress": 45
     },
     {
       "id": "e2dKOOVYiaE",
       "artist": "740VICEJAVIER",
       "song": "MIJAM KONKURENCJE",
       "title": "740VICEJAVIER - MIJAM KONKURENCJE",
-      "views": 519,
+      "views": 520,
       "url": "https://www.youtube.com/watch?v=e2dKOOVYiaE",
       "thumb": "https://i.ytimg.com/vi/e2dKOOVYiaE/mqdefault.jpg",
       "nextTier": 3,
       "nextName": "Inferno",
-      "missing": 481,
+      "missing": 480,
       "progress": 4
     },
     {
@@ -345,12 +345,6 @@
       "total": 2265,
       "top": "fpTg6Q4nbIs",
       "topViews": 577
-    },
-    {
-      "date": "2026-11-01",
-      "total": 2286,
-      "top": "fpTg6Q4nbIs",
-      "topViews": 590
     },
     {
       "date": "2026-11-02",
@@ -711,6 +705,12 @@
       "total": 2556,
       "top": "fpTg6Q4nbIs",
       "topViews": 722
+    },
+    {
+      "date": "2027-01-01",
+      "total": 2558,
+      "top": "fpTg6Q4nbIs",
+      "topViews": 723
     }
   ],
   "tracks": {
@@ -753,7 +753,7 @@
       "artist": "740FREDO",
       "song": "APF",
       "title": "740FREDO - APF",
-      "views": 722,
+      "views": 723,
       "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
       "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg",
       "publishedText": "20 wrz 2026",
@@ -770,7 +770,7 @@
       "artist": "740VICEJAVIER",
       "song": "MIJAM KONKURENCJE",
       "title": "740VICEJAVIER - MIJAM KONKURENCJE",
-      "views": 519,
+      "views": 520,
       "url": "https://www.youtube.com/watch?v=e2dKOOVYiaE",
       "thumb": "https://i.ytimg.com/vi/e2dKOOVYiaE/mqdefault.jpg",
       "publishedText": "19 wrz 2026",
@@ -778,7 +778,7 @@
       "move": 0,
       "peak": 1,
       "weeks": 16,
-      "viewsDelta": 2
+      "viewsDelta": 3
     },
     {
       "pos": 3,
@@ -839,7 +839,7 @@
       "artist": "740FREDO",
       "song": "APF",
       "title": "740FREDO - APF",
-      "views": 722,
+      "views": 723,
       "viewsDelta": 8,
       "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
       "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg",
@@ -874,6 +874,19 @@
     },
     {
       "pos": 4,
+      "id": "e2dKOOVYiaE",
+      "artist": "740VICEJAVIER",
+      "song": "MIJAM KONKURENCJE",
+      "title": "740VICEJAVIER - MIJAM KONKURENCJE",
+      "views": 520,
+      "viewsDelta": 3,
+      "url": "https://www.youtube.com/watch?v=e2dKOOVYiaE",
+      "thumb": "https://i.ytimg.com/vi/e2dKOOVYiaE/mqdefault.jpg",
+      "publishedText": "19 wrz 2026",
+      "pct": 0.6
+    },
+    {
+      "pos": 5,
       "id": "mNgVoXvDhHE",
       "artist": "740FREDO",
       "song": "SNOOVERS (DISS SOSA)",
@@ -884,19 +897,6 @@
       "thumb": "https://i.ytimg.com/vi/mNgVoXvDhHE/mqdefault.jpg",
       "publishedText": "10 paź 2026",
       "pct": 0.7
-    },
-    {
-      "pos": 5,
-      "id": "e2dKOOVYiaE",
-      "artist": "740VICEJAVIER",
-      "song": "MIJAM KONKURENCJE",
-      "title": "740VICEJAVIER - MIJAM KONKURENCJE",
-      "views": 519,
-      "viewsDelta": 2,
-      "url": "https://www.youtube.com/watch?v=e2dKOOVYiaE",
-      "thumb": "https://i.ytimg.com/vi/e2dKOOVYiaE/mqdefault.jpg",
-      "publishedText": "19 wrz 2026",
-      "pct": 0.4
     }
   ],
   "artists": [
@@ -904,7 +904,7 @@
       "pos": 1,
       "name": "740FREDO",
       "tracks": 4,
-      "views": 2037,
+      "views": 2038,
       "share": 79.7,
       "viewsDelta": 22,
       "bestPos": 1,
@@ -912,7 +912,7 @@
         "id": "fpTg6Q4nbIs",
         "song": "APF",
         "title": "740FREDO - APF",
-        "views": 722,
+        "views": 723,
         "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
         "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg"
       },
@@ -926,15 +926,15 @@
       "pos": 2,
       "name": "740VICEJAVIER",
       "tracks": 1,
-      "views": 519,
+      "views": 520,
       "share": 20.3,
-      "viewsDelta": 2,
+      "viewsDelta": 3,
       "bestPos": 2,
       "top": {
         "id": "e2dKOOVYiaE",
         "song": "MIJAM KONKURENCJE",
         "title": "740VICEJAVIER - MIJAM KONKURENCJE",
-        "views": 519,
+        "views": 520,
         "url": "https://www.youtube.com/watch?v=e2dKOOVYiaE",
         "thumb": "https://i.ytimg.com/vi/e2dKOOVYiaE/mqdefault.jpg"
       },
@@ -949,15 +949,15 @@
     {
       "id": "fpTg6Q4nbIs",
       "from": "2026-10-12",
-      "to": "2026-12-31",
-      "days": 81,
+      "to": "2027-01-01",
+      "days": 82,
       "artist": "740FREDO",
       "song": "APF",
       "title": "740FREDO - APF",
       "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
       "fromText": "12 paź 2026",
-      "toText": "31 gru 2026"
+      "toText": "1 sty 2027"
     },
     {
       "id": "e2dKOOVYiaE",
@@ -1020,7 +1020,7 @@
       "artist": "740FREDO",
       "song": "APF",
       "title": "740FREDO - APF",
-      "views": 722,
+      "views": 723,
       "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
       "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg",
       "thumbLarge": "https://i.ytimg.com/vi/fpTg6Q4nbIs/hqdefault.jpg",
@@ -1034,14 +1034,14 @@
       "artist": "740VICEJAVIER",
       "song": "MIJAM KONKURENCJE",
       "title": "740VICEJAVIER - MIJAM KONKURENCJE",
-      "views": 519,
+      "views": 520,
       "url": "https://www.youtube.com/watch?v=e2dKOOVYiaE",
       "thumb": "https://i.ytimg.com/vi/e2dKOOVYiaE/mqdefault.jpg",
       "thumbLarge": "https://i.ytimg.com/vi/e2dKOOVYiaE/hqdefault.jpg",
       "publishedAt": "2026-09-19T00:46:43Z",
       "publishedText": "19 wrz 2026",
       "isNew": false,
-      "viewsDelta": 2
+      "viewsDelta": 3
     },
     {
       "id": "PqJv58Venx0",
