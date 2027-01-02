@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T20:46:25.607Z",
-  "chartDate": "2027-01-01",
-  "prevDate": "2026-12-25",
+  "generatedAt": "2027-01-02T01:54:22.532Z",
+  "chartDate": "2027-01-02",
+  "prevDate": "2026-12-26",
   "channel": {
     "title": "HELLSIDE RECORDS",
     "url": "https://www.youtube.com/@HELLSIDERECORDS"
@@ -69,7 +69,7 @@
     "channelCreatedAt": "2026-09-13T12:42:24.227131Z",
     "viewsDelta": 25,
     "firstRelease": "13 wrz 2026",
-    "snapshots": 68,
+    "snapshots": 69,
     "firstSnapshot": "2026-09-19"
   },
   "now": [
@@ -89,7 +89,7 @@
       "peak": 1,
       "weeks": 15,
       "viewsDelta": 8,
-      "daysAtTop": 82,
+      "daysAtTop": 83,
       "tier": 2
     },
     {
@@ -711,6 +711,12 @@
       "total": 2558,
       "top": "fpTg6Q4nbIs",
       "topViews": 723
+    },
+    {
+      "date": "2027-01-02",
+      "total": 2558,
+      "top": "fpTg6Q4nbIs",
+      "topViews": 723
     }
   ],
   "tracks": {
@@ -949,15 +955,15 @@
     {
       "id": "fpTg6Q4nbIs",
       "from": "2026-10-12",
-      "to": "2027-01-01",
-      "days": 82,
+      "to": "2027-01-02",
+      "days": 83,
       "artist": "740FREDO",
       "song": "APF",
       "title": "740FREDO - APF",
       "thumb": "https://i.ytimg.com/vi/fpTg6Q4nbIs/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=fpTg6Q4nbIs",
       "fromText": "12 paź 2026",
-      "toText": "1 sty 2027"
+      "toText": "2 sty 2027"
     },
     {
       "id": "e2dKOOVYiaE",
